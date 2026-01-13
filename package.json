@@ -29,7 +29,7 @@
     "@expo/vector-icons": "^10.0.3",
     "@react-navigation/web": "^1.0.0-alpha.9",
     "contacts": "^1.0.0",
-    "expo": "^34.0.1",
+    "expo": "^48.0.0",
     "expo-asset": "^6.0.0",
     "expo-constants": "6.0.0",
     "expo-contacts": "^6.0.0",
